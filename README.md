@@ -3,13 +3,13 @@
 A collection of all [Material Design](https://pictogrammers.com/library/mdi/) SVG icon paths as Java enum constants --
 ready to be used in any Java program.
 
-![Material Design](https://github.com/Maran23/svgnode/blob/demo/demo/library_materialdesign.webp)
+![Material Design](https://github.com/Maran-Tools/svgnode/blob/demo/demo/library_materialdesign.webp)
 
 ## Features
 
 - 🎨 All Material Design icons as Java enums
 - 🔗 No dependencies
-- 📐 Designed as a companion library for [SvgNode](https://github.com/Maran23/svgnode) for use in JavaFX applications --
+- 📐 Designed as a companion library for [SvgNode](https://github.com/Maran-Tools/svgnode) for use in JavaFX applications --
   but works in any Java context
 
 ## Installation
@@ -55,10 +55,10 @@ import tools.maran.svg.materialdesign.MDIWorld;
 
 SVG svg = MDIInterface.HOME;
 // Switch from interface to world SVG.
-svg =MDIWorld.HOME_CITY;
+svg = MDIWorld.HOME_CITY;
 ```
 
-### Usage with [SvgNode](https://github.com/Maran23/svgnode)
+### Usage with [SvgNode](https://github.com/Maran-Tools/svgnode)
 
 #### Java
 
