@@ -3,7 +3,9 @@
 A collection of all [Material Design](https://pictogrammers.com/library/mdi/) SVG icon paths as Java enum constants --
 ready to be used in any Java program.
 
-![Material Design](https://github.com/Maran-Tools/svgnode/blob/demo/demo/library_materialdesign.webp)
+| Light                                                                                                     | Dark                                                                                                    |
+|-----------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
+| ![Material Design light](https://github.com/Maran-Tools/svgnode/blob/demo/docs/materialdesign-light.webp) | ![Material Design dark](https://github.com/Maran-Tools/svgnode/blob/demo/docs/materialdesign-dark.webp) |
 
 ## Features
 
