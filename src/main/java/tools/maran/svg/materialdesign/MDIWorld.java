@@ -3,7 +3,7 @@ package tools.maran.svg.materialdesign;
 import tools.maran.svg.SVG;
 
 /// Material Design Icons depicting **the physical world and everything in it**.
-/// Contains all World SVG paths, which can be retrieved by calling {@link #path()} or {@link #toString()}.
+/// Contains all World SVG paths, which can be retrieved by calling [#path()] or [#toString()].
 ///
 /// This category captures tangible objects, living beings, places, and activities:
 ///
@@ -28,8 +28,8 @@ import tools.maran.svg.SVG;
 ///
 /// SVG icons are licensed under the Apache 2.0 license (Apache 2.0).
 ///
-/// [Material Design License](https://github.com/Templarian/MaterialDesign/blob/master/LICENSE)
-/// [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+/// - [Material Design License](https://github.com/Templarian/MaterialDesign/blob/master/LICENSE)
+/// - [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 ///
 /// @author Marius Hanl
 public enum MDIWorld implements SVG {

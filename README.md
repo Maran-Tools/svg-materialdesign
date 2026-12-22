@@ -10,7 +10,7 @@ ready to be used in any Java program.
 ## Features
 
 - 🎨 All Material Design icons as Java enums
-- 🔗 No dependencies
+- 🔗 No dependencies except the tiny [SVG](https://github.com/Maran-Tools/svg) interface
 - 📐 Designed as a companion library for [SvgNode](https://github.com/Maran-Tools/svgnode) for use in JavaFX applications --
   but works in any Java context
 
@@ -28,14 +28,14 @@ ready to be used in any Java program.
 <dependency>
     <groupId>tools.maran</groupId>
     <artifactId>svg-materialdesign</artifactId>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
 </dependency>
 ```
 
 ### Gradle
 
 ```groovy
-implementation 'tools.maran:svg-materialdesign:1.0.1'
+implementation 'tools.maran:svg-materialdesign:1.0.2'
 ```
 
 ## Usage
@@ -68,7 +68,7 @@ svg = MDIWorld.HOME_CITY;
 import tools.maran.svgnode.SvgNode;
 import tools.maran.svg.materialdesign.MDIInterface;
 
-SvgNode node = new SvgNode(MDIInterface.HOME, 32);
+SvgNode node = new SvgNode(MDIInterface.HOME.path(), 32);
 ```
 
 #### FXML
@@ -85,6 +85,12 @@ SvgNode node = new SvgNode(MDIInterface.HOME, 32);
 ```
 
 ## Changelog
+
+### Version 1.0.2
+
+- Initialize the icons at build time in GraalVM native images, for a smaller binary and faster startup
+- Improve documentation
+- Update dependencies
 
 ### Version 1.0.1
 
