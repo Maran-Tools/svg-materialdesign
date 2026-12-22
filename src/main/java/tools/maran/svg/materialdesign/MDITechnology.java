@@ -3,7 +3,7 @@ package tools.maran.svg.materialdesign;
 import tools.maran.svg.SVG;
 
 /// Material Design Icons related to **technology and the digital world**.
-/// Contains all Technology SVG paths, which can be retrieved by calling {@link #path()} or {@link #toString()}.
+/// Contains all Technology SVG paths, which can be retrieved by calling [#path()] or [#toString()].
 ///
 /// This category covers everything that lives on a screen, in a rack, or on a wire:
 ///
@@ -20,8 +20,8 @@ import tools.maran.svg.SVG;
 ///
 /// SVG icons are licensed under the Apache 2.0 license (Apache 2.0).
 ///
-/// [Material Design License](https://github.com/Templarian/MaterialDesign/blob/master/LICENSE)
-/// [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+/// - [Material Design License](https://github.com/Templarian/MaterialDesign/blob/master/LICENSE)
+/// - [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 ///
 /// @author Marius Hanl
 public enum MDITechnology implements SVG {

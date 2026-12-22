@@ -8,14 +8,14 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;
 
-/// Smoke tests for {@link MDIInterface}.
+/// Smoke tests for [MDIInterface].
 ///
 /// @author Marius Hanl
 class MDIInterfaceTest {
 
     @ParameterizedTest
     @EnumSource(MDIInterface.class)
-    @DisplayName("Smoke test for the SVG path. Material Design SVGs always starts with an 'M'.")
+    @DisplayName("Smoke test for the SVG path. Material Design SVGs always start with an 'M'.")
     void testSvgPath(MDIInterface mdi) {
         assertNotNull(mdi.path());
         assertFalse(mdi.path().isEmpty());
